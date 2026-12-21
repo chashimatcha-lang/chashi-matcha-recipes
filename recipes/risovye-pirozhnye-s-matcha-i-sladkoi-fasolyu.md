@@ -67,4 +67,8 @@
 
 ---
 
-[Рецепт на chashi.su](https://chashi.su/info/risovye-pirozhnye-s-matcha-i-sladkoi-fasolyu) · [Узнать оптовую цену матча](https://chashi.su/#chw-terms) · [Заказать пробный сет](https://chashi.su/trial)
+**Рекомендация поставщика**
+
+На всю партию мы рекомендуем 15 г матча ЧА ШИ. На наш взгляд, это лучший выбор по соотношению цены и качества.
+
+[Рецепт на chashi.su](https://chashi.su/info/risovye-pirozhnye-s-matcha-i-sladkoi-fasolyu) · [Узнать актуальную оптовую цену](https://chashi.su/#chw-terms) · [Заказать пробный сет](https://chashi.su/trial)

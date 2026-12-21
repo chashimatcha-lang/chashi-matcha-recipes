@@ -47,4 +47,8 @@
 
 ---
 
-[Рецепт на chashi.su](https://chashi.su/info/goryachii-toddi-s-brendi-i-matcha) · [Узнать оптовую цену матча](https://chashi.su/#chw-terms) · [Заказать пробный сет](https://chashi.su/trial)
+**Рекомендация поставщика**
+
+На одну порцию мы рекомендуем 1 г матча ЧА ШИ. На наш взгляд, это лучший выбор по соотношению цены и качества.
+
+[Рецепт на chashi.su](https://chashi.su/info/goryachii-toddi-s-brendi-i-matcha) · [Узнать актуальную оптовую цену](https://chashi.su/#chw-terms) · [Заказать пробный сет](https://chashi.su/trial)
