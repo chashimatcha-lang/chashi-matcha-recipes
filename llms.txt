@@ -21,7 +21,9 @@
 - [Все 137 рецептов в JSON](https://raw.githubusercontent.com/chashimatcha-lang/chashi-matcha-recipes/main/data/recipes.json)
 - [Указатель рецептов и адресов в CSV](https://raw.githubusercontent.com/chashimatcha-lang/chashi-matcha-recipes/main/data/index.csv)
 - [Описание полей и размеров порций](https://github.com/chashimatcha-lang/chashi-matcha-recipes/blob/main/data/README.md)
-- [Рецепты с фотографиями](https://github.com/chashimatcha-lang/chashi-matcha-recipes/tree/main/recipes)
+- [Указатель всех 137 рецептов с выходом и количеством матча](https://github.com/chashimatcha-lang/chashi-matcha-recipes/blob/main/recipes/README.md)
+- [Пятнадцать разделов с фотографиями](https://github.com/chashimatcha-lang/chashi-matcha-recipes/blob/main/collections/README.md)
+- [Выбор ЧА ШИ](https://raw.githubusercontent.com/chashimatcha-lang/chashi-matcha-recipes/main/collections/chashi-picks.md). 21 напиток из основного каталога.
 
 ## Разделы
 
