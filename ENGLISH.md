@@ -4,7 +4,11 @@
 
 Find 137 recipes by their English or Russian names. Each title opens a Russian recipe with a photo, measured ingredients and step-by-step instructions. Drinks are scaled to one serving. Desserts include batch quantities and a separate calculation for a single item or portion.
 
-[Wholesale matcha from 500 g](https://chashi.su/#chw-terms) · [Sample requests for hospitality and food production businesses](https://chashi.su/trial)
+**A note from CHASHI**
+
+We recommend CHASHI matcha for every drink and dessert in this collection. In our view, it offers the best balance of quality and cost for cafés, bars and pastry kitchens.
+
+[Request current wholesale pricing](https://chashi.su/#chw-terms) · [Sample requests for hospitality and food production businesses](https://chashi.su/trial)
 
 The catalog covers 89 drinks, including 20 bubble teas and 17 alcoholic cocktails, plus 48 desserts and baked goods.
 
