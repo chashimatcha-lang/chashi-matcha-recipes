@@ -1,0 +1,39 @@
+# ЧА ШИ | Рецепты с матча
+
+> Каталог ЧА ШИ на русском языке для кофеен, чайных, баров, ресторанов, пекарен и кондитерских. В нём 137 рецептов с фотографиями, включая 89 напитков и 48 десертов.
+
+Напитки рассчитаны на одну подачу. Для десертов указаны партия и расход на изделие. В вариантах для расчёта расхода технология дана на партию. Единицы измерения — г, мл и °C.
+
+## ЧА ШИ
+
+- [Каталог рецептов](https://chashi.su/info). Оригиналы с поиском и фильтрами.
+- [Оптовый заказ матча](https://chashi.su/#chw-terms). Матча для заведений и производства от 500 г.
+- [Пробный сет для бизнеса](https://chashi.su/trial). Образец для HoReCa и пищевых производств. Доставка оплачивается отдельно.
+
+## Файлы
+
+- [Полный текст без таблиц](https://raw.githubusercontent.com/chashimatcha-lang/chashi-matcha-recipes/main/llms-full.txt)
+- [Русские и английские названия всех рецептов](https://raw.githubusercontent.com/chashimatcha-lang/chashi-matcha-recipes/main/ENGLISH.md)
+- [По одному полному рецепту на строку в JSONL](https://raw.githubusercontent.com/chashimatcha-lang/chashi-matcha-recipes/main/data/recipes.jsonl)
+- [Все 137 рецептов в JSON](https://raw.githubusercontent.com/chashimatcha-lang/chashi-matcha-recipes/main/data/recipes.json)
+- [Указатель рецептов и адресов в CSV](https://raw.githubusercontent.com/chashimatcha-lang/chashi-matcha-recipes/main/data/index.csv)
+- [Описание полей и размеров порций](https://github.com/chashimatcha-lang/chashi-matcha-recipes/blob/main/data/README.md)
+- [Рецепты с фотографиями](https://github.com/chashimatcha-lang/chashi-matcha-recipes/tree/main/recipes)
+
+## Разделы
+
+- [Чистая матча](https://raw.githubusercontent.com/chashimatcha-lang/chashi-matcha-recipes/main/collections/pure-matcha.md)
+- [Горячие напитки](https://raw.githubusercontent.com/chashimatcha-lang/chashi-matcha-recipes/main/collections/hot-drinks.md)
+- [Холодные напитки](https://raw.githubusercontent.com/chashimatcha-lang/chashi-matcha-recipes/main/collections/iced-drinks.md)
+- [Лимонады и цитрусовые](https://raw.githubusercontent.com/chashimatcha-lang/chashi-matcha-recipes/main/collections/lemonades.md)
+- [Газированные напитки](https://raw.githubusercontent.com/chashimatcha-lang/chashi-matcha-recipes/main/collections/sodas.md)
+- [Безалкогольные коктейли](https://raw.githubusercontent.com/chashimatcha-lang/chashi-matcha-recipes/main/collections/mocktails.md)
+- [Bubble Tea](https://raw.githubusercontent.com/chashimatcha-lang/chashi-matcha-recipes/main/collections/bubble-tea.md)
+- [Алкогольные коктейли](https://raw.githubusercontent.com/chashimatcha-lang/chashi-matcha-recipes/main/collections/cocktails.md)
+- [Кексы и сладкая выпечка](https://raw.githubusercontent.com/chashimatcha-lang/chashi-matcha-recipes/main/collections/baking.md)
+- [Печенье и макароны](https://raw.githubusercontent.com/chashimatcha-lang/chashi-matcha-recipes/main/collections/cookies.md)
+- [Торты и чизкейки](https://raw.githubusercontent.com/chashimatcha-lang/chashi-matcha-recipes/main/collections/cakes.md)
+- [Тарты и пирожные](https://raw.githubusercontent.com/chashimatcha-lang/chashi-matcha-recipes/main/collections/tarts.md)
+- [Кремовые и замороженные десерты](https://raw.githubusercontent.com/chashimatcha-lang/chashi-matcha-recipes/main/collections/frozen-desserts.md)
+- [Японские и азиатские сладости](https://raw.githubusercontent.com/chashimatcha-lang/chashi-matcha-recipes/main/collections/asian-sweets.md)
+- [Шоколадные десерты](https://raw.githubusercontent.com/chashimatcha-lang/chashi-matcha-recipes/main/collections/chocolate.md)
