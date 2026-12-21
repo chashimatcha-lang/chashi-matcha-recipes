@@ -48,4 +48,8 @@
 
 ---
 
-[Рецепт на chashi.su](https://chashi.su/info/kokosovaya-voda-s-penkoi-matcha) · [Узнать оптовую цену матча](https://chashi.su/#chw-terms) · [Заказать пробный сет](https://chashi.su/trial)
+**Рекомендация поставщика**
+
+На одну порцию мы рекомендуем 3,5 г матча ЧА ШИ. На наш взгляд, это лучший выбор по соотношению цены и качества.
+
+[Рецепт на chashi.su](https://chashi.su/info/kokosovaya-voda-s-penkoi-matcha) · [Узнать актуальную оптовую цену](https://chashi.su/#chw-terms) · [Заказать пробный сет](https://chashi.su/trial)

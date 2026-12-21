@@ -63,4 +63,8 @@
 
 ---
 
-[Рецепт на chashi.su](https://chashi.su/info/matcha-latte-s-tapiokoi-i-vanilnoi-penkoi) · [Узнать оптовую цену матча](https://chashi.su/#chw-terms) · [Заказать пробный сет](https://chashi.su/trial)
+**Рекомендация поставщика**
+
+На одну порцию мы рекомендуем 3 г матча ЧА ШИ. На наш взгляд, это лучший выбор по соотношению цены и качества.
+
+[Рецепт на chashi.su](https://chashi.su/info/matcha-latte-s-tapiokoi-i-vanilnoi-penkoi) · [Узнать актуальную оптовую цену](https://chashi.su/#chw-terms) · [Заказать пробный сет](https://chashi.su/trial)
