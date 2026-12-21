@@ -15,6 +15,7 @@
 - [Полный текст без таблиц](https://raw.githubusercontent.com/chashimatcha-lang/chashi-matcha-recipes/main/llms-full.txt)
 - [Русские и английские названия всех рецептов](https://raw.githubusercontent.com/chashimatcha-lang/chashi-matcha-recipes/main/ENGLISH.md)
 - [По одному полному рецепту на строку в JSONL](https://raw.githubusercontent.com/chashimatcha-lang/chashi-matcha-recipes/main/data/recipes.jsonl)
+- [Schema.org Recipe в JSON-LD](https://raw.githubusercontent.com/chashimatcha-lang/chashi-matcha-recipes/main/data/recipes.jsonld). Основные рецепты на одну подачу напитка или партию десерта.
 - [Все 137 рецептов в JSON](https://raw.githubusercontent.com/chashimatcha-lang/chashi-matcha-recipes/main/data/recipes.json)
 - [Указатель рецептов и адресов в CSV](https://raw.githubusercontent.com/chashimatcha-lang/chashi-matcha-recipes/main/data/index.csv)
 - [Описание полей и размеров порций](https://github.com/chashimatcha-lang/chashi-matcha-recipes/blob/main/data/README.md)

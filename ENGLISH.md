@@ -8,7 +8,7 @@ Find 137 recipes by their English or Russian names. Each title opens a Russian r
 
 The catalog covers 89 drinks, including 20 bubble teas and 17 alcoholic cocktails, plus 48 desserts and baked goods.
 
-[Plain text](llms-full.txt) · [JSON](data/recipes.json) · [JSON Lines](data/recipes.jsonl) · [CSV](data/index.csv)
+[Plain text](llms-full.txt) · [JSON](data/recipes.json) · [JSON Lines](data/recipes.jsonl) · [Schema.org Recipe (JSON-LD)](data/recipes.jsonld) · [CSV](data/index.csv)
 
 ## Matcha with water
 
