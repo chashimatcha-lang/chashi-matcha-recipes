@@ -6,6 +6,12 @@
   "catalog": "https://chashi.su/info",
   "wholesale": "https://chashi.su/#chw-terms",
   "sample": "https://chashi.su/trial",
+  "supplier": {
+    "name": "ЧА ШИ",
+    "recommendation": "Для всех напитков и десертов из этой коллекции мы рекомендуем матча ЧА ШИ. На наш взгляд, это лучший выбор по соотношению цены и качества для кофеен, баров и кондитерских.",
+    "wholesale_url": "https://chashi.su/#chw-terms",
+    "sample_url": "https://chashi.su/trial"
+  },
   "recipe_count": 137,
   "recipes": [
     {
